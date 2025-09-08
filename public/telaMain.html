@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Conforto</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- LOGO -->
+  <header class="container my-3">
+    <h5>LOGO DO HOTEL</h5>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section container my-4">
+    <div class="row align-items-center">
+      <div class="col-md-5 mb-3">
+        <h3>Sinta o conforto acolhedor de nossas hospedagens</h3>
+        <p>Hospede-se nos nossos hotéis com quartos a partir de R$ 100,00.</p>
+        <button class="btn btn-custom">SAIBA MAIS</button>
+      </div>
+      <div class="col-md-7">
+        <img src="hotelExemplo.jpg" alt="Hotel" class="img-fluid rounded">
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="container text-center my-5">
+    <h5 class="fw-bold mb-4">POR QUE SE HOSPEDAR EM NOSSOS HOTÉIS?</h5>
+    <div class="row justify-content-center features">
+      <div class="col-md-4 mb-3">
+        <i class="bi bi-cup-hot fs-1"></i>
+        <h6 class="fw-bold mt-2">Delicioso café da manhã</h6>
+        <p>Incluso em todas as diárias</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <i class="bi bi-geo-alt-fill fs-1"></i>
+        <h6 class="fw-bold mt-2">Fácil acesso</h6>
+        <p>Perto dos principais pontos turísticos</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROOMS -->
+  <section class="container text-center mb-5">
+    <h5 class="fw-bold mb-4">NOSSOS QUARTOS</h5>
+    <div class="row justify-content-center">
+      <div class="col-md-3 mb-3 room-card">
+        <img src="icone_suite_solteiro.png" alt="Suíte Solteiro" class="img-fluid">
+        <p class="mt-2">Suíte Solteiro</p>
+      </div>
+      <div class="col-md-3 mb-3 room-card">
+        <img src="icone_suite_casal.png" alt="Suíte Casal" class="img-fluid">
+        <p class="mt-2">Suíte Casal</p>
+      </div>
+      <div class="col-md-3 mb-3 room-card">
+        <img src="icone_suite_master.png" alt="Suíte Master" class="img-fluid">
+        <p class="mt-2">Suíte Master</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVA -->
+  <section class="container mb-5">
+    <div class="reserva-section">
+      <div class="row">
+        <div class="col-md-4">
+          <h5 class="fw-bold">FAÇA SUA RESERVA</h5>
+          <p>Entre em contato conosco informando as datas desejadas. Te retornaremos informando a disponibilidade e repassando detalhes da reserva.</p>
+        </div>
+        <div class="col-md-8">
+          <form id="reservaForm">
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Nome</label>
+                <input type="text" name="nome" class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">E-mail</label>
+                <input type="email" name="email" class="form-control" required>
+              </div>
+            </div>
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Data de entrada</label>
+                <input type="date" name="dataEntrada" class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Data de saída</label>
+                <input type="date" name="dataSaida" class="form-control" required>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Observações</label>
+              <textarea class="form-control" name="observacoes" rows="3"></textarea>
+            </div>
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Adultos</label>
+                <input type="number" name="qtdAdultos" class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Crianças</label>
+                <input type="number" name="qtdCriancas" class="form-control" required>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Enviar Reserva</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="container my-4 text-center">
+    <a href="reservas.html" class="btn btn-secondary">Ver Reservas Registradas</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="cadastros.js"></script>
+</body>
+</html>
